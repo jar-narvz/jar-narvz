@@ -1,5 +1,5 @@
 ### Jared Narvaez
-cs + ds @ uc berkeley '27. multi-agent systems intern at physaflow, building propose-only domain agents for data-center operations in python.
+cs + ds @ uc berkeley '27. currently undergrad researcher, prev @ physaflow
 
 - site: https://jarnarvz.com
 - résumé: https://jarnarvz.com/Jared-Narvaez-Resume.pdf
